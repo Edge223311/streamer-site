@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ОН ДОЛЖЕН БЫТЬ СТРИМЕРОМ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Курсор -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Интро -->
+    <div class="intro" id="intro">
+        <div class="intro-content">
+            <h1 class="intro-title">⚠️ ВНИМАНИЕ ⚠️</h1>
+            <p class="intro-text">Сейчас ты увидишь кое-что особенное...</p>
+            <button class="btn-intro" onclick="startSite()">🚀 ПОГНАЛИ</button>
+        </div>
+    </div>
+
+    <!-- Основной сайт -->
+    <main id="mainSite" style="opacity: 0; visibility: hidden; transition: all 0.5s;">
+        
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+            <h1 class="hero-title glitch" data-text="ЕМУ НАДО НА ТВИЧ">ЕМУ НАДО НА ТВИЧ</h1>
+            <p class="hero-subtitle">Будущая легенда стриминга ещё не начала стримить 💀</p>
+            <div class="scroll-down">
+                <span>ЛИСТАЙ ВНИЗ</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section class="gallery">
+            <h2 class="section-title">📸 ЕГО ЛУЧШИЕ ФОТО</h2>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-card" data-tilt>
+                    <div class="img-container">
+                        <img src="assets/image.png" alt="Funny moment" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="img-placeholder">🎮</div>
+                    </div>
+                    <div class="card-overlay">
+                        <p>Когда сказал что сегодня рано ляжешь</p>
+                    </div>
+                </div>
+                <div class="gallery-card" data-tilt>
+                    <div class="img-container">
+                        <img src="assets/imag1e.png" alt="Funny moment" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="img-placeholder">🤯</div>
+                    </div>
+                    <div class="card-overlay">
+                        <p>Лицо человека который понял что-то важное</p>
+                    </div>
+                </div>
+                <div class="gallery-card" data-tilt>
+                    <div class="img-container">
+                        <img src="assets/imag2e.png" alt="Funny moment" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="img-placeholder">👑</div>
+                    </div>
+                    <div class="card-overlay">
+                        <p>Главный по настроению в компании</p>
+                    </div>
+                </div>
+                <div class="gallery-card" data-tilt>
+                    <div class="img-container">
+                        <img src="assets/ima23ge.png" alt="Funny moment" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="img-placeholder">💀</div>
+                    </div>
+                    <div class="card-overlay">
+                        <p>Когда друг сказал что он тащит</p>
+                    </div>
+                </div>
+                <div class="gallery-card" data-tilt>
+                    <div class="img-container">
+                        <img src="assets/im31age.png" alt="Funny moment" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="img-placeholder">🔥</div>
+                    </div>
+                    <div class="card-overlay">
+                        <p>В момент максимальной концентрации</p>
+                    </div>
+                </div>
+                <div class="gallery-card" data-tilt>
+                    <div class="img-container">
+                        <img src="assets/2026-01-27_221748.png" alt="Funny moment" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                        <div class="img-placeholder">🎤</div>
+                    </div>
+                    <div class="card-overlay">
+                        <p>Готов к стриму... морально</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Причины -->
+        <section class="reasons">
+            <h2 class="section-title">🎯 ПОЧЕМУ ОН?</h2>
+            <div class="reasons-grid">
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-front">
+                        <span class="reason-num">01</span>
+                        <span class="reason-emoji">🎭</span>
+                        <h3>ХАРИЗМА</h3>
+                    </div>
+                    <div class="reason-back">
+                        <p>Его шутки смешные даже когда он не старается</p>
+                        <div class="stat-bar">
+                            <div class="stat-fill" style="width: 95%"></div>
+                        </div>
+                        <span class="stat-label">Харизма: 95/100</span>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-front">
+                        <span class="reason-num">02</span>
+                        <span class="reason-emoji">🎪</span>
+                        <h3>ЭНЕРГИЯ</h3>
+                    </div>
+                    <div class="reason-back">
+                        <p>Может говорить ни о чём 3 часа подряд и это интересно</p>
+                        <div class="stat-bar">
+                            <div class="stat-fill" style="width: 90%"></div>
+                        </div>
+                        <span class="stat-label">Энергия: 90/100</span>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-front">
+                        <span class="reason-num">03</span>
+                        <span class="reason-emoji">💎</span>
+                        <h3>ВАЙБ</h3>
+                    </div>
+                    <div class="reason-back">
+                        <p>С ним просто приятно проводить время</p>
+                        <div class="stat-bar">
+                            <div class="stat-fill" style="width: 100%"></div>
+                        </div>
+                        <span class="stat-label">Вайб: 100/100</span>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-front">
+                        <span class="reason-num">04</span>
+                        <span class="reason-emoji">⚡</span>
+                        <h3>ПОТЕНЦИАЛ</h3>
+                    </div>
+                    <div class="reason-back">
+                        <p>Все друзья говорят что он будет топом</p>
+                        <div class="stat-bar">
+                            <div class="stat-fill" style="width: 92%"></div>
+                        </div>
+                        <span class="stat-label">Потенциал: 92/100</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Мемы -->
+        <section class="memes-section">
+            <h2 class="section-title">🔥 ТУПЫЕ СЛОВА</h2>
+            <div class="memes-grid">
+                <div class="meme-card">
+                    <div class="meme-icon">🤫</div>
+                    <h3>СКАНДИНАВСКИЙ МОЛЧАЛЬНИК</h3>
+                    <p>Когда просто молчишь и смотришь в стену</p>
+                    <span class="meme-tag">#сигма</span>
+                </div>
+                <div class="meme-card">
+                    <div class="meme-icon">🧢</div>
+                    <h3>NO CAP</h3>
+                    <p>Когда говоришь правду и это реально</p>
+                    <span class="meme-tag">#nocap</span>
+                </div>
+                <div class="meme-card">
+                    <div class="meme-icon">💀</div>
+                    <h3>Я УМЕР</h3>
+                    <p>Когда что-то слишком смешное или кринжовое</p>
+                    <span class="meme-tag">#dead</span>
+                </div>
+                <div class="meme-card">
+                    <div class="meme-icon">🔥</div>
+                    <h3>ГОРИТ</h3>
+                    <p>Когда что-то реально крутое происходит</p>
+                    <span class="meme-tag">#fire</span>
+                </div>
+                <div class="meme-card">
+                    <div class="meme-icon">🤡</div>
+                    <h3>КЛОУН</h3>
+                    <p>Когда кто-то тупит или выделывается</p>
+                    <span class="meme-tag">#clown</span>
+                </div>
+                <div class="meme-card">
+                    <div class="meme-icon">📉</div>
+                    <h3>ИЗИ</h3>
+                    <p>Когда всё получилось слишком легко</p>
+                    <span class="meme-tag">#easy</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Тест -->
+        <section class="quiz-section">
+            <h2 class="section-title">🎮 ТЕСТ НА ГОТОВНОСТЬ</h2>
+            <p class="section-desc">Узнай насколько он готов к стримам!</p>
+            <div class="quiz-container">
+                <div class="quiz-question" id="quizQuestion">
+                    <h3 id="questionText">Сможет ли он развлекать зрителей?</h3>
+                </div>
+                <div class="quiz-options">
+                    <button class="quiz-btn" onclick="answerQuiz(1)">💀 ДА ЛЕГКО</button>
+                    <button class="quiz-btn" onclick="answerQuiz(2)">🤔 НУ ВРОДЕ ДА</button>
+                    <button class="quiz-btn" onclick="answerQuiz(3)">🔥 КОНЕЧНО ДА!</button>
+                </div>
+                <div class="quiz-result" id="quizResult" style="display: none;">
+                    <div class="result-emoji" id="resultEmoji">🏆</div>
+                    <h3 id="resultTitle">ОН ГОТОВ!</h3>
+                    <p id="resultText">Его харизма пробивает экраны!</p>
+                    <button class="quiz-restart" onclick="restartQuiz()">ПРОЙТИ ЕЩЁ РАЗ</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Цитаты -->
+        <section class="quotes">
+            <h2 class="section-title">💬 ЕГО КРЫЛАТЫЕ ФРАЗЫ</h2>
+            <div class="quotes-container">
+                <div class="quote active">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Да это вообще не сложно, я так просто</p>
+                    <span class="quote-source">— Когда получилось с первого раза</span>
+                </div>
+                <div class="quote">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Ну всё, точно последняя</p>
+                    <span class="quote-source">— Перед тем как продолжить</span>
+                </div>
+                <div class="quote">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Я просто смотрю, не мешайте</p>
+                    <span class="quote-source">— Когда сам всё испортил</span>
+                </div>
+                <div class="quote">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Всё под контролем, я просто проверял</p>
+                    <span class="quote-source">— Когда всё пошло не по плану</span>
+                </div>
+            </div>
+            <div class="quote-dots" id="quoteDots"></div>
+        </section>
+
+        <!-- Финал -->
+        <section class="final">
+            <div class="final-content">
+                <h2 class="final-title">🚀 ВРЕМЯ ПРИШЛО</h2>
+                <p class="final-text">Мир должен увидеть его стримы</p>
+                <a href="https://dashboard.twitch.tv/" target="_blank" class="btn-final" onclick="launchConfetti()">
+                    <span>ЗАПУСТИТЬ СТРИМ</span>
+                    <span class="btn-icon">🎬</span>
+                </a>
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-desc">Поддержки</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value">0%</span>
+                        <span class="stat-desc">Сомнений</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value">∞</span>
+                        <span class="stat-desc">Потенциала</span>
+                    </div>
+                </div>
+                <p class="final-meme">ИМБА • ВАЙБ • ИЗИ • NO CAP • ГОРИТ</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Сделано с ❤️ для будущего стримера</p>
+            <p class="footer-note">*друг всегда поддержит*</p>
+        </footer>
+    </main>
+
+    <!-- Конфетти -->
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
